@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls \"d:\\\\ABOUT ME\\\\Projects\\\\SabayPH\" 2>/dev/null)",
+      "Read(//d/ABOUT ME/Projects/SabayPH/**)",
+      "Bash(npm create *)",
+      "Bash(npm install *)",
+      "Bash(npx tailwindcss *)",
+      "Bash(Copy-Item \"d:\\\\ABOUT ME\\\\Projects\\\\SabayPH\\\\sabay_ph_web\\\\sabayph_logo.png\" \"d:\\\\ABOUT ME\\\\Projects\\\\SabayPH\\\\sabay_ph_web\\\\sabayph\\\\public\\\\logo.png\" -Force)",
+      "Bash(npm run *)",
+      "Bash(npx playwright *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5173)",
+      "Bash(cp /tmp/sabayph-verify/verify.mjs \"d:/ABOUT ME/Projects/SabayPH/sabay_ph_web/sabayph/verify.mjs\")",
+      "Bash(node verify.mjs)",
+      "Bash(ls /tmp/sabayph-verify/ 2>/dev/null || ls \"d:/ABOUT ME/Projects/SabayPH/sabay_ph_web/sabayph/\"*.png 2>/dev/null)",
+      "Read(//d/tmp/sabayph-verify/**)"
+    ]
+  }
+}
